@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cimera</title>
+    <script>
+      document.documentElement.dataset.theme =
+        localStorage.getItem("theme") || "dark";
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <span class="logoMark"><i data-lucide="sun" class="icon"></i></span>
+        Cimera
+      </div>
+
+      <form class="searchBox">
+        <div class="searchContainer">
+          <i data-lucide="search" class="icon"></i>
+          <input type="text" id="search" placeholder="Search city or place" />
+        </div>
+        <button class="searchBtn">
+          <i data-lucide="arrow-right" class="icon"></i>
+        </button>
+      </form>
+
+      <div class="nav-actions">
+        <div class="units" role="group">
+          <button class="unit" data-unit="C">°C</button>
+          <button class="unit" data-unit="F">°F</button>
+        </div>
+        <button class="modeBtn">
+          <i data-lucide="moon" class="icon themeIcon"></i>
+        </button>
+      </div>
+    </header>
+    <main>
+      <div class="container">
+        <section class="now">
+          <div class="heroCard">
+            <div class="heroIcon"><i data-lucide="cloud-off"></i></div>
+            <div class="heroTop">
+              <p class="heroPlace">
+                <span data-lucide="map-pin" class="icon"></span>
+                <span class="placeName">-</span>
+              </p>
+              <p class="heroDate"></p>
+            </div>
+            <div class="heroTemp">
+              <span class="heroTempValue">-</span
+              ><span class="heroTempUnit"></span>
+            </div>
+            <div class="heroBottom">
+              <p class="heroCondition">&nbsp;</p>
+              <div class="heroRange">
+                <div class="rangeTrack">
+                  <span class="rangeDot"></span>
+                </div>
+                <div class="rangeLabels">
+                  <span>Low <strong></strong></span>
+                  <span>High <strong></strong></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="metricGrid">
+            <div class="metricCard">
+              <div class="metricTop">
+                <span class="metricIcon"
+                  ><i data-lucide="thermometer" class="icon"></i
+                ></span>
+                <p>Feels like</p>
+              </div>
+              <div class="metricInfo"><span></span></div>
+              <div class="metricBottom"><p></p></div>
+            </div>
+            <div class="metricCard">
+              <div class="metricTop">
+                <span class="metricIcon"
+                  ><i data-lucide="droplet" class="icon"></i
+                ></span>
+                <p>Humidity</p>
+              </div>
+              <div class="metricInfo"><span></span></div>
+              <div class="metricBottom">
+                <div class="bar" style="--v: 0%"><span></span></div>
+              </div>
+            </div>
+            <div class="metricCard">
+              <div class="metricTop">
+                <span class="metricIcon"
+                  ><i data-lucide="wind" class="icon"></i
+                ></span>
+                <p>Wind</p>
+              </div>
+              <div class="metricInfo"><span></span><small></small></div>
+              <div class="metricBottom"></div>
+            </div>
+            <div class="metricCard">
+              <div class="metricTop">
+                <span class="metricIcon"
+                  ><i data-lucide="cloud-rain" class="icon"></i
+                ></span>
+                <p>Precipitation</p>
+              </div>
+              <div class="metricInfo">
+                <span class="precipitaitonText"></span><small></small>
+              </div>
+              <div class="metricBottom"></div>
+            </div>
+          </div>
+        </section>
+        <section class="forecast">
+          <div class="head">
+            <span class="eyebrow hide">5 day forecast</span>
+            <div class="forecastGrid">
+              <div class="daysCard">
+                <ul class="daysCardList"></ul>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="footer">
+      <span>Weather for - · Updated</span>
+      <span>Temperatures in - · Wind in -</span>
+      <span class="footerLink"
+        ><a
+          href="https://open-meteo.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Weather data by Open-Meteo.com</a
+        ></span
+      >
+    </footer>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
