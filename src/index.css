@@ -1,0 +1,53 @@
+:root {
+  --ground: #edf1ee;
+  --ink: #16241f;
+  --muted: #55655f;
+  --line: #d2dbd6;
+  --accent: #3b6fd4;
+  --display: "Bricolage Grotesque", sans-serif;
+  --r: 0.625rem;
+}
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+body {
+  background-color: var(--ground);
+  color: var(--ink);
+  font-family: "Public Sans", system-ui, sans-serif;
+}
+
+button,
+label,
+input,
+p {
+  font-family: inherit;
+}
+input {
+  width: 100%;
+}
+section {
+  margin: 2rem auto;
+  max-width: 700px;
+  width: calc(100% - 3rem);
+}
+input {
+  border: 1px solid black;
+  border-radius: var(--r);
+  height: 44px;
+  padding: 0.875rem;
+}
+input[type="date"] {
+  background-color: white;
+}
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+h1,
+h2 {
+  font-family: var(--display);
+}

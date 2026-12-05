@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 14 612 180" role="img" aria-label="Kharcha">
+  <g fill="none" stroke="#16241f" stroke-width="16">
+    <path d="M8 20V140"/>
+    <path d="M100 20V140M100 96C100 78 112 68 127 68C142 68 154 78 154 96V140"/>
+    <circle cx="220" cy="100" r="32"/><path d="M252 60V140"/>
+    <path d="M290 60V140M290 98C290 80 302 68 316 68"/>
+    <path d="M394.6 77.4A32 32 0 1 0 394.6 122.6"/>
+    <path d="M433 20V140M433 96C433 78 445 68 460 68C475 68 487 78 487 96V140"/>
+  </g>
+  <path d="M8 100L54 20H76L16 118H8Z M24 91L36 79L76 140H56Z" fill="#16241f"/>
+  <g transform="translate(14 34) rotate(24 543 100)" fill="none" stroke="#3b6fd4" stroke-width="16">
+    <circle cx="543" cy="100" r="32"/><path d="M575 60V140"/>
+  </g>
+  <path d="M538 66L526 42M567 70L561 46" fill="none" stroke="#3b6fd4" stroke-width="6" stroke-linecap="round"/>
+</svg>

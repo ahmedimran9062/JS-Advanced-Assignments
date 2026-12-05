@@ -1,0 +1,22 @@
+header {
+  max-width: 700px;
+  width: calc(100% - 3rem);
+  margin: 0 auto;
+  padding-top: 2rem;
+}
+.logo {
+  display: block;
+  width: clamp(120px, 15vw, 280px);
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+.totalExpense {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: clamp(3rem, 9vw, 4.5rem);
+}
+.totalLabel {
+  color: var(--muted);
+  font-size: 1.1rem;
+}

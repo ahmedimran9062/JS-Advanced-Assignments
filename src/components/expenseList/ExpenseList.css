@@ -1,0 +1,39 @@
+.listHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+.listHead h2 {
+  text-decoration: underline double 1px var(--accent);
+  text-underline-offset: 2px;
+}
+.listCount {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.expenseList {
+  margin: 1.5rem 0;
+}
+.expenseItem {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 1rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--line);
+  align-items: baseline;
+}
+.expenseItem:last-child {
+  border: none;
+}
+.expenseTitle {
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+.expenseAmount {
+  align-self: self-end;
+}
+.expenseDate {
+  min-width: 4rem;
+  text-align: center;
+  align-self: self-end;
+}
