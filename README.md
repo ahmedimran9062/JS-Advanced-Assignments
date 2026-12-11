@@ -2,10 +2,13 @@
 
 A clean, lightweight React application for tracking daily expenses, managing spending history, and viewing real-time totals—with automatic browser persistence via `localStorage`.
 
+**Live Link:** [View Live Demo](https://kharch-a.vercel.app)
+
 ## Features
 
 - **Add, Edit & Delete Expenses:** Create new expense entries with a title, amount (in Rs.), category, date, and optional description, or edit/remove existing entries anytime.
 - **Live Total Calculation:** Automatically calculates and displays total spending in the header whenever expenses are recorded.
+- **Live Summary Cards:** Automatically tracks and displays your highest-spending category (with its share of total expenses), average expense across entries, and most recent expense.
 - **Client-Side Validation:** Instant, inline field validation without page reloads.
 - **Persistent Storage:** Automatically saves and restores all expense records in `localStorage` so data stays intact across page refreshes.
 - **Responsive Design:** Scales smoothly across mobile, tablet, and desktop screens using CSS Modules and fluid sizing.
