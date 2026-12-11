@@ -1,0 +1,25 @@
+.header {
+  width: 100%;
+  padding-top: 2rem;
+}
+.logo {
+  display: block;
+  width: clamp(7.5rem, 15vw, 17.5rem);
+  height: auto;
+  margin-bottom: 1rem;
+}
+.logoBig {
+  display: block;
+  width: clamp(18.75rem, 26vw, 31.25rem);
+  height: auto;
+  margin-bottom: 1rem;
+}
+.totalExpense {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: clamp(3rem, 9vw, 4.5rem);
+}
+.totalLabel {
+  color: var(--muted);
+  font-size: 1.1rem;
+}

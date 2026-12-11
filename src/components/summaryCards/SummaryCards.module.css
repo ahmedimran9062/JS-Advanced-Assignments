@@ -1,0 +1,41 @@
+.summaryGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+.summaryCard {
+  padding: 1rem 1.25rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.total {
+  white-space: nowrap;
+}
+.wide {
+  grid-column: span 2;
+}
+.summaryCard:last-child {
+  grid-column: span 2;
+}
+.summaryLabel {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+.summaryValue {
+  margin-top: 0.75rem;
+  font-family: var(--display);
+  font-size: 1.75rem;
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+.summarySub {
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+}

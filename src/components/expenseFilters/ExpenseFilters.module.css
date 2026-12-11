@@ -1,0 +1,30 @@
+/* ExpenseFilters.module.css */
+.search {
+  position: relative;
+  margin: 1.25rem 0 0.75rem;
+  color: var(--muted);
+}
+
+.search svg {
+  position: absolute;
+  left: 0.875rem;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.search input {
+  height: 44px;
+  padding: 0 0.875rem 0 2.75rem;
+  background: #fff;
+  color: var(--ink);
+  font-size: 1.0625rem;
+}
+.search input::placeholder {
+  font-size: 1rem;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
