@@ -1,16 +1,70 @@
-# React + Vite
+# Kharcha — Personal Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, lightweight React application for tracking daily expenses, managing spending history, and viewing real-time totals—with automatic browser persistence via `localStorage`.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Add, Edit & Delete Expenses:** Create new expense entries with a title, amount (in Rs.), category, date, and optional description, or edit/remove existing entries anytime.
+- **Live Total Calculation:** Automatically calculates and displays total spending in the header whenever expenses are recorded.
+- **Client-Side Validation:** Instant, inline field validation without page reloads.
+- **Persistent Storage:** Automatically saves and restores all expense records in `localStorage` so data stays intact across page refreshes.
+- **Responsive Design:** Scales smoothly across mobile, tablet, and desktop screens using CSS Modules and fluid sizing.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React (Hooks: `useState`, `useEffect`, `useRef`)
+- **Styling:** CSS Modules (`*.module.css`)
+- **Storage:** Browser `localStorage`
+- **Build Tool:** Vite (or Create React App)
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+Make sure you have **Node.js** (v18 or higher recommended) and **npm** installed on your machine.
+
+### Installation & Setup
+
+1. **Clone the repository on the `Assignment-09` branch:**
+
+   ```bash
+   git clone -b Assignment-09 https://github.com/ahmedimran9062/JS-Advanced-Assignments.git
+   cd JS-Advanced-Assignments
+   ```
+
+2. **Install dependencies:**
+
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server:**
+
+   ```bash
+   npm run dev
+   ```
+
+   _(If your project uses Create React App instead of Vite, run `npm start`.)_
+
+4. **Open in your browser:**
+   Visit the local URL shown in your terminal (typically `http://localhost:5173` for Vite or `http://localhost:3000` for CRA).
+
+## Building for Production
+
+To create an optimized production bundle:
+
+```bash
+npm run build
+```
+
+The compiled files will be generated in the `dist/` (or `build/`) directory, ready for deployment on Vercel, Netlify, or GitHub Pages.
+
+## Project Structure
+
+```
+src/
+├── assets/          # Logos and static SVG icons
+├── components/      # UI components (Header, ExpenseForm, ExpenseList, etc.)
+├── App.jsx          # Root component
+└── main.jsx         # Application entry point
+```
