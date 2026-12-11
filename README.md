@@ -15,7 +15,7 @@ A clean, lightweight React application for tracking daily expenses, managing spe
 
 ## Tech Stack
 
-- **Frontend:** React (Hooks: `useState`, `useEffect`, `useRef`)
+- **Frontend:** React (Hooks: `useState`, `useEffect`)
 - **Styling:** CSS Modules (`*.module.css`)
 - **Storage:** Browser `localStorage`
 - **Build Tool:** Vite (or Create React App)
