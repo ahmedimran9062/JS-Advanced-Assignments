@@ -1,0 +1,30 @@
+.header {
+  width: calc(100% - 5rem);
+  margin: 1rem auto;
+  border-bottom: var(--border-thin) solid var(--color-ink);
+  display: flex;
+  flex-direction: column;
+}
+.headerText {
+  font-size: var(--size-logo);
+  border-bottom: var(--border-header) solid var(--color-ink);
+  font-family: var(--font-display);
+  font-weight: 900;
+}
+.headerDate {
+  font-size: var(--text-base);
+  margin: 1rem 0 0.75rem;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .headerText {
+    font-weight: 700;
+    border-bottom: var(--border-thick) solid var(--color-ink);
+  }
+}
+@media (max-width: 500px) {
+  .header {
+    width: calc(100% - 2.5rem);
+  }
+}

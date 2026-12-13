@@ -1,0 +1,85 @@
+.formCard {
+  grid-column: span 1;
+  background-color: var(--color-yellow);
+  border: var(--border-thin) var(--color-ink) solid;
+  padding: var(--space-lg);
+  border-top-left-radius: var(--radius-stat);
+  border-bottom-right-radius: 2.5rem;
+}
+.formCard h2 {
+  font-size: var(--text-3xl);
+  margin-bottom: var(--space-lg);
+  font-style: italic;
+  font-weight: 800;
+  font-family: var(--font-display);
+}
+.formCard input,
+.formCard textarea,
+.formCard select {
+  border: var(--border-thin) solid transparent;
+  border-bottom: var(--border-thin) solid var(--color-ink);
+  height: var(--height-input);
+  margin-bottom: var(--space-md);
+  padding: var(--space-sm);
+  font-size: var(--text-base);
+  transition:
+    border-radius 0.25s,
+    border-color 0.25s;
+}
+
+.formCard textarea {
+  min-width: 100%;
+  min-height: 7rem;
+  resize: vertical;
+}
+.formCard ::placeholder {
+  color: var(--color-placeholder);
+}
+.formCard select:invalid {
+  color: var(--color-placeholder);
+}
+.formCard select option {
+  color: var(--color-ink);
+}
+.formCard .todoFormBtn {
+  background-color: var(--color-ink);
+  height: var(--height-add-button);
+  color: var(--color-white);
+  font-size: 1.75rem;
+  width: 100%;
+  margin-top: var(--space-md);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 700;
+  border: var(--border-thin) var(--color-ink) solid;
+}
+.todoFormBtn:hover,
+.todoFormBtn:focus-visible {
+  background-color: var(--color-white);
+  color: var(--color-ink);
+  border: var(--border-thin) var(--color-ink) solid;
+}
+.todoFormBtn:active {
+  transform: scale(0.97);
+}
+.formCard input:focus-visible,
+.formCard textarea:focus-visible,
+.formCard select:focus-visible {
+  outline: none;
+  border: var(--border-thin) var(--color-ink) solid;
+}
+.formCard input:focus-visible {
+  border-radius: 0 28px 0 0;
+}
+.formCard textarea:focus-visible {
+  border-radius: 28px 0 28px 0;
+}
+
+.formCard select:focus-visible {
+  border-radius: 28px 0 0 28px;
+}
+@media (max-width: 890px) {
+  .formCard {
+    grid-column: span 2;
+  }
+}

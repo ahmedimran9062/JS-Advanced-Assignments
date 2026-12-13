@@ -1,0 +1,179 @@
+.todoCard {
+  padding: var(--space-xl);
+  border: var(--border-thin) solid var(--color-ink);
+  transition: all 0.2s ease;
+}
+
+.todoCard:is(:hover, :focus-within) {
+  transform: translateY(-4px);
+  position: relative;
+  z-index: 1;
+}
+.todoCard h3 {
+  font-size: var(--size-title-low);
+  margin: var(--space-md) 0 var(--space-sm);
+}
+
+.todoCard .todoLabel {
+  display: block;
+  text-transform: capitalize;
+  font-weight: 600;
+  font-size: var(--text-base);
+}
+.actionBtnsContainer {
+  display: grid;
+  gap: var(--space-xs);
+  margin: var(--space-xl) 0 0;
+  grid-template-columns: repeat(3, max-content);
+}
+.actionBtnsContainer button {
+  background-color: transparent;
+  height: var(--height-button-sm);
+  font-size: var(--text-sm);
+  border: var(--border-thin) solid var(--color-ink);
+  padding: 0 1.5rem;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+.actionBtnsContainer .completeBtn {
+  background-color: var(--color-ink);
+  color: var(--color-white);
+}
+.actionBtnsContainer button:hover {
+  background-color: var(--color-ink);
+  color: var(--color-white);
+}
+.todoCard .actionBtnsContainer .completeBtn:hover {
+  color: var(--color-white);
+  background-color: var(--color-green);
+  border-color: var(--color-green);
+}
+.todoCard[data-priority="high"] {
+  border: none;
+  grid-column: span 2;
+  background-color: var(--color-red);
+  color: var(--color-white);
+  corner-top-right-shape: squircle;
+  border-top-right-radius: var(--radius-feature);
+}
+.todoCard[data-priority="high"] h3 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--size-title-high);
+  margin: var(--space-md) 0;
+  font-weight: 800;
+  line-height: 1;
+  max-width: 768px;
+}
+.todoCard[data-priority="high"] .actionBtnsContainer button {
+  border-color: var(--color-white);
+  color: var(--color-white);
+}
+.todoCard[data-priority="high"] .actionBtnsContainer .completeBtn {
+  background-color: var(--color-white);
+  color: var(--color-ink);
+}
+.todoCard[data-priority="high"] .actionBtnsContainer .completeBtn:hover {
+  background-color: var(--color-green);
+  color: var(--color-white);
+}
+.todoCard[data-priority="high"] .actionBtnsContainer button:hover {
+  color: var(--color-ink);
+  background-color: var(--color-white);
+}
+
+.todoCard[data-priority="medium"] {
+  border: none;
+
+  grid-column: span 2;
+  border: var(--border-thin) var(--color-blue) solid;
+  background-color: var(--color-white);
+  border-left: var(--space-lg) var(--color-blue) solid;
+  color: var(--color-ink);
+}
+.todoCard[data-priority="medium"] .todoLabel {
+  color: var(--color-blue);
+}
+.todoCard[data-priority="medium"] h3 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--size-title-medium);
+  margin: var(--space-md) 0 var(--space-sm);
+}
+.todoCard[data-priority="low"] h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+}
+.todoCard[data-priority="low"] .actionBtnsContainer {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.todoCard[data-priority="low"] .actionBtnsContainer .completeBtn {
+  grid-column: span 2;
+}
+.todoCard[data-complete="true"] {
+  background-color: var(--color-ink);
+  color: var(--color-lavender);
+}
+.todoCard[data-complete="true"] .todoLabel {
+  color: var(--color-yellow);
+}
+.todoCard[data-complete="true"] h3 {
+  font-size: var(--size-title-low);
+  text-decoration: line-through var(--color-yellow) 3px;
+}
+.todoCard[data-complete="true"] .actionBtnsContainer button {
+  border-color: var(--color-white);
+  color: var(--color-white);
+}
+.todoCard[data-complete="true"] .actionBtnsContainer button:hover {
+  border: none;
+
+  background-color: var(--color-yellow);
+  color: var(--color-ink);
+}
+.todoCard[data-complete="true"] .actionBtnsContainer .undoBtn {
+  border: none;
+  background-color: var(--color-yellow);
+  color: var(--color-ink);
+}
+
+/* ===== Card hover ===== */
+.todoCard {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.todoCard:is(:hover, :focus-within) {
+  transform: translateY(-4px);
+  position: relative;
+  z-index: 1;
+}
+.todoCard[data-priority="high"]:is(:hover, :focus-within) {
+  box-shadow: 0 14px 28px -8px #d9042980;
+}
+.todoCard[data-priority="medium"]:is(:hover, :focus-within) {
+  box-shadow: 0 14px 28px -8px #5a678580;
+}
+.todoCard[data-priority="low"]:is(:hover, :focus-within) {
+  box-shadow: 0 14px 28px -8px #2b2d4266;
+}
+.todoCard[data-complete="true"]:is(:hover, :focus-within) {
+  box-shadow: 0 14px 28px -8px #2b2d4280;
+}
+@media (max-width: 650px) {
+  .todoCard[data-priority="low"] {
+    grid-column: span 2;
+  }
+  .todoCard[data-complete="true"] {
+    grid-column: span 2;
+  }
+}
+@media (max-width: 480px) {
+  .todoCard .actionBtnsContainer {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .todoCard .actionBtnsContainer .completeBtn {
+    grid-column: span 2;
+  }
+}

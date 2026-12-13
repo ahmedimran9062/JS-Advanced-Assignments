@@ -1,0 +1,92 @@
+:root {
+  --color-pink: #edf2f4;
+  --color-ink: #2b2d42;
+  --color-yellow: #8d99ae;
+  --color-red: #d90429;
+  --color-blue: #5a6785;
+  --color-white: #ffffff;
+  --color-lavender: #c3cad8;
+  --color-placeholder: #646e84;
+  --color-green: #2a6f57;
+  --color-accent: #ef233c;
+
+  --font-display: "Fraunces", serif;
+  --font-body: "DM Sans", sans-serif;
+
+  --size-logo: clamp(3rem, 9vw, 8rem);
+  --size-stat: clamp(2.5rem, 5vw, 4.5rem);
+  --size-title-high: clamp(2rem, 4vw, 3.25rem);
+  --size-title-medium: clamp(1.5rem, 2.6vw, 2.25rem);
+  --size-title-low: 1.5rem;
+  --size-search: clamp(1.125rem, 2vw, 1.5rem);
+
+  --text-sm: 0.875rem;
+  --text-md: 0.9375rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-3xl: 2.5rem;
+
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 1.75rem;
+  --space-2xl: 3rem;
+
+  --border-thin: 2px;
+  --border-thick: 3px;
+  --border-header: 8px;
+  --radius-pill: 50px;
+  --radius-stat: 56px;
+  --radius-feature: 96px;
+
+  --height-button-sm: 2.75rem;
+  --height-button: 3rem;
+  --height-input: 3.25rem;
+  --height-add-button: 4rem;
+}
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: var(--color-pink);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+input,
+textarea,
+select {
+  font-family: inherit;
+  width: 100%;
+  display: block;
+  background-color: var(--color-white);
+  border: none;
+  border-bottom: var(--border-thin) var(--color-ink) solid;
+}
+label {
+  display: block;
+  font-weight: 600;
+  font-size: var(--text-sm);
+  margin-bottom: 0.375rem;
+}
+button {
+  border: none;
+  border-radius: var(--radius-pill);
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-family: inherit;
+  -webkit-tap-highlight-color: transparent;
+
+  transition:
+    background-color 0.15s,
+    color 0.15s,
+    transform 0.1s;
+}
+button:active {
+  transform: scale(0.96);
+}

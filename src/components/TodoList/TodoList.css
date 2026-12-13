@@ -1,0 +1,16 @@
+.todoList {
+  list-style-type: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0 0 var(--space-2xl);
+  gap: var(--space-lg);
+}
+.noResult {
+  text-align: center;
+  text-wrap: balance;
+  font-size: 1.75rem;
+  line-height: 1;
+  font-weight: 600;
+  margin: 2rem 0;
+  color: var(--color-placeholder);
+}

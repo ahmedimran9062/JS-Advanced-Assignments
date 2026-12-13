@@ -1,0 +1,24 @@
+.filterContainer {
+  display: flex;
+  gap: var(--space-md);
+  margin: var(--space-lg) 0;
+  flex-wrap: wrap;
+}
+.filterBtns {
+  background-color: transparent;
+  border: var(--border-thin) var(--color-ink) solid;
+  color: var(--color-ink);
+  height: var(--height-button);
+  font-size: var(--text-base);
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0 var(--space-lg);
+}
+.filterBtns:hover {
+  background-color: var(--color-ink);
+  color: var(--color-white);
+}
+.filterBtns.active {
+  background-color: var(--color-ink);
+  color: var(--color-white);
+}
